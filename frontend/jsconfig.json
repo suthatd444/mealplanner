@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    // ... your other compiler options
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "@assets/*": ["src/assets/*"]
+    },
+  },
+  "include": ["src"],
+  // "references": [{ "path": "./jsconfig.node.json" }]
+}
